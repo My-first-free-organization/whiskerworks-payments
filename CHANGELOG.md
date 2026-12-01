@@ -1,4 +1,4 @@
 # Changelog
 
-## Sprint 152
-- payments: maintenance and dependency updates (2026-11-30 13:14)
+## Sprint 153
+- payments: maintenance and dependency updates (2026-12-01 07:12)
